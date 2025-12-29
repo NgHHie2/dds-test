@@ -1,0 +1,11 @@
+module Messenger {
+  @topic
+  @final
+  struct Message {
+    string from;
+    string subject;
+    @key long subject_id;
+    string text;
+    long count;
+  };
+};
